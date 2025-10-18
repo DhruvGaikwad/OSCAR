@@ -3,3 +3,5 @@
 2-To activate OSCAR say 'HEY OSCAR' only then it will run 
 
 3-google does not support 'googlesearch' module anymore so i use duckingo DDGS
+
+4-MASTER branch is the main one 
